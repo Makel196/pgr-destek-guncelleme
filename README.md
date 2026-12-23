@@ -1,4 +1,4 @@
-# Ar-Ge Destek · Android 1.1.2
+# Ar-Ge Destek · Android 1.1.3
 
 [**Android paketini indir**](https://github.com/Makel196/pgr-destek-guncelleme/blob/main/ArGe-Destek.apk?raw=true)
 
@@ -7,9 +7,9 @@ Android imza uyuşmazlığı bildirirse kurulumu durdurup yöneticinize başvuru
 
 Bu pilot sürüm Android 8 ve üstünü destekler. Yüklü sürümü Profil → Uygulama güncellemeleri bölümünde görebilirsiniz.
 
-Sürüm kodu **116** · Dosya boyutu **214,788 bayt**
+Sürüm kodu **117** · Dosya boyutu **218,153 bayt**
 
 SHA-256
 ~~~
-3ecd77f4bc17a758c3f920ca8147127bcc9973e6be2ac3b1a354cddfaa50e5f1
+2a90f38b4a03388718bce90b9d09edb3aee8661ce197b23edd3dbe322502be2a
 ~~~
